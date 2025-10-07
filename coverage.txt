@@ -1,0 +1,21 @@
+[2m2025-10-03T22:30:05.304935Z[0m [31mERROR[0m [2mfoundry_compilers_artifacts_solc::sources[0m[2m:[0m [3merror[0m[2m=[0m"C:/Users/Hp/Desktop/foundry-smart-contract-lottery/lib/chainlink-brownie-contracts/contracts\src/v0.8/vrf/mocks/VRFCoordinatorV2_5Mock.sol": The system cannot find the path specified. (os error 3)
+[2m2025-10-03T22:30:05.307651Z[0m [31mERROR[0m [2mfoundry_compilers_artifacts_solc::sources[0m[2m:[0m [3merror[0m[2m=[0m"C:/Users/Hp/Desktop/foundry-smart-contract-lottery/lib/chainlink-brownie-contracts/contracts\src/v0.8/vrf/mocks/VRFCoordinatorV2_5Mock.sol": The system cannot find the path specified. (os error 3)
+[2m2025-10-03T22:30:05.308188Z[0m [31mERROR[0m [2mfoundry_compilers_artifacts_solc::sources[0m[2m:[0m [3merror[0m[2m=[0m"C:/Users/Hp/Desktop/foundry-smart-contract-lottery/lib/chainlink-brownie-contracts/contracts\src/v0.8/vrf/dev/VRFConsumerBaseV2Plus.sol": The system cannot find the path specified. (os error 3)
+[2m2025-10-03T22:30:05.309575Z[0m [31mERROR[0m [2mfoundry_compilers_artifacts_solc::sources[0m[2m:[0m [3merror[0m[2m=[0m"C:/Users/Hp/Desktop/foundry-smart-contract-lottery/lib/chainlink-brownie-contracts/contracts\src/v0.8/vrf/dev/libraries/VRFV2PlusClient.sol": The system cannot find the path specified. (os error 3)
+[2m2025-10-03T22:30:05.444833Z[0m [31mERROR[0m [2mfoundry_compilers_artifacts_solc::sources[0m[2m:[0m [3merror[0m[2m=[0m"C:/Users/Hp/Desktop/foundry-smart-contract-lottery/lib/chainlink-brownie-contracts/contracts\src/v0.8/vrf/mocks/VRFCoordinatorV2_5Mock.sol": The system cannot find the path specified. (os error 3)
+[2m2025-10-03T22:30:05.446021Z[0m [31mERROR[0m [2mfoundry_compilers_artifacts_solc::sources[0m[2m:[0m [3merror[0m[2m=[0m"C:/Users/Hp/Desktop/foundry-smart-contract-lottery/lib/chainlink-brownie-contracts/contracts\src/v0.8/vrf/mocks/VRFCoordinatorV2_5Mock.sol": The system cannot find the path specified. (os error 3)
+Unable to resolve imports:
+      "@chainlink/contracts/src/v0.8/vrf/mocks/VRFCoordinatorV2_5Mock.sol" in "C:/Users/Hp/Desktop/foundry-smart-contract-lottery/script\HelperConfig.s.sol"
+      "@chainlink/contracts/src/v0.8/vrf/mocks/VRFCoordinatorV2_5Mock.sol" in "C:/Users/Hp/Desktop/foundry-smart-contract-lottery/test\staging\RaffleStagingTest.t.sol"
+      "@chainlink/contracts/src/v0.8/vrf/mocks/VRFCoordinatorV2_5Mock.sol" in "C:/Users/Hp/Desktop/foundry-smart-contract-lottery/test\unit\RaffleTest.t.sol"
+      "foundry-devops/src/DevOpsTools.sol" in "C:/Users/Hp/Desktop/foundry-smart-contract-lottery/script\Interactions.s.sol"
+      "@chainlink/contracts/src/v0.8/vrf/mocks/VRFCoordinatorV2_5Mock.sol" in "C:/Users/Hp/Desktop/foundry-smart-contract-lottery/script\Interactions.s.sol"
+      "@chainlink/contracts/src/v0.8/vrf/dev/libraries/VRFV2PlusClient.sol" in "C:/Users/Hp/Desktop/foundry-smart-contract-lottery/src\Raffle.sol"
+      "@chainlink/contracts/src/v0.8/vrf/dev/VRFConsumerBaseV2Plus.sol" in "C:/Users/Hp/Desktop/foundry-smart-contract-lottery/src\Raffle.sol"
+      "@solmate/tokens/ERC20.sol" in "C:/Users/Hp/Desktop/foundry-smart-contract-lottery/test\mocks\LinkToken.sol"
+with remappings:
+      @chainlink/contracts/=C:/Users/Hp/Desktop/foundry-smart-contract-lottery/lib/chainlink-brownie-contracts/contracts/
+      forge-std/=C:/Users/Hp/Desktop/foundry-smart-contract-lottery/lib/forge-std/src/
+      chainlink-brownie-contracts/=C:/Users/Hp/Desktop/foundry-smart-contract-lottery/lib/chainlink-brownie-contracts/
+Compiling 28 files with Solc 0.8.19
+Solc 0.8.19 finished in 470.93ms
